@@ -15,17 +15,17 @@ Get packages and files from an existing repository by using the following comman
 ```
 sudo apt-get update
 sudo apt-get upgrade
-git clone https://github.com/EdjeElectronics/TensorFlow-Lite-Object-Detection-on-Android-and-Raspberry-Pi tflite1
-cd tflite1
+git clone https://github.com/jsten07/countYourBirds countYourBirds
+cd countYourBirds
 ```
 Create virtual environment:
 ```
 sudo pip3 install virtualenv
-python3 -m venv tflite1-env
+python3 -m venv bird-env
 ```
 This virtual environment has to be started every time you want to use it by:
 ```
-source tflite1-env/bin/activate
+source bird-env/bin/activate
 ```
 Get object detection **starter model** from the [this TensorFlow website](https://www.tensorflow.org/lite/models/object_detection/overview). When you copy the link from the website you can get and unzip the model like this:
 ```
@@ -34,7 +34,9 @@ unzip coco* -d Sample_TF_Lite_Model
 ```
 
 Now you should be able to run an object detection video with the following commands (a window should appear which shows what your camera observes)
-```python3 TFLite_detection_webcam.py --modeldir=Sample_TF_Lite_Model```
+```
+python3 TFLite_detection_webcam.py --modeldir=Sample_TF_Lite_Model
+```
 
 Motion: 
 
