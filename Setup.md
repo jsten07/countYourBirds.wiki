@@ -39,7 +39,14 @@ python3 TFLite_detection_webcam.py --modeldir=Sample_TF_Lite_Model
 ```
 
 ### Motion: 
-
+Motion is used to detect if something in front of your camera is moving. You can install it like this:
+```
+sudo apt-get install motion
+```
+To detect the motion correctly (e.g. to not save to many pictures or to miss some) you can set the several parameters in your motion.conf file. Therefore just use a IDE or text editor of your choice to edit the file and set all the parameters that are explained [here](https://motion-project.github.io/4.3.1/motion_config.html). From command line and if you have installed geany (normally that is default on your Pi) you can also use this from command line to start editing:
+```
+geany motion.conf
+```
 
 ### Classification:
 
