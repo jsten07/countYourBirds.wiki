@@ -27,11 +27,6 @@ This virtual environment has to be started every time you want to use it by:
 ```
 source bird-env/bin/activate
 ```
-Get object detection **starter model** from the [this TensorFlow website](https://www.tensorflow.org/lite/models/object_detection/overview). When you copy the link from the website you can get and unzip the model like this:
-```
-wget <Link>
-unzip coco* -d Sample_TF_Lite_Model
-```
 
 Just for **test **purposes you now should be able to run an object detection video with the following commands (a window should appear which shows what your camera observes)
 ```
