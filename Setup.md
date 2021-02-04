@@ -61,6 +61,11 @@ Finish your setup by running the prepared setup.py by just typing (when you are 
 python setup.py
 ```
 
+If you've run the setup once and want to change the time period in which the value is send to the openSenseMap you have to adjust the correspoding crontab by: 
+```
+crontab -e
+```
+
 If you want to use other TensorflowLite models you have to set them in the TFLite_classify_birds.py (`interpreter = ...`) for another classification model or in the motion.conf (`on_event_end ...`).
 
 # countYourBirds
