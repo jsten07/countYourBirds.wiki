@@ -1,4 +1,4 @@
-What you need:
+### What you need:
 - Raspberry Pi (we used Raspbery Pi 4 with 2 and 4 GB, but the more the better)
 - Raspberry Pi camera (works with Camera Module V2 and Raspberry Pi High Quality Camera)
 - Micro SD Card (at least 16 GB, again: the more the better)
