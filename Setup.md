@@ -33,12 +33,15 @@ wget <Link>
 unzip coco* -d Sample_TF_Lite_Model
 ```
 
-Now you should be able to run an object detection video with the following commands (a window should appear which shows what your camera observes)
+Just for **test **purposes you now should be able to run an object detection video with the following commands (a window should appear which shows what your camera observes)
 ```
 python3 TFLite_detection_webcam.py --modeldir=Sample_TF_Lite_Model
 ```
 
-Motion: 
+### Motion: 
 
 
-Classification:
+### Classification:
+
+
+# countYourBirds
