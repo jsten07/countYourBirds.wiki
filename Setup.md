@@ -7,11 +7,34 @@ What you need:
 Basic setup of Raspberry Pi can be done like described [here](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)
 If you don't have screen and keyboard available to use your Pi you can also use VNC like described [here ](https://www.raspberrypi.org/documentation/remote-access/vnc/). With this you benefit from the remote access to your Raspberry Pi from anywhere.
 
-Camera:
+### Camera
 - [Connect the camera to your Pi](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera/2)
 
-Image recognition:
+### [Image recognition ](https://tutorials-raspberrypi.de/raspberry-pi-objekterkennung-mittels-tensorflow-und-kamera/)
+Get packages and files from an existing repository by using the following commands:
+```
+sudo apt-get update
+sudo apt-get upgrade
+git clone https://github.com/EdjeElectronics/TensorFlow-Lite-Object-Detection-on-Android-and-Raspberry-Pi tflite1
+cd tflite1
+```
+Create virtual environment:
+```
+sudo pip3 install virtualenv
+python3 -m venv tflite1-env
+```
+This virtual environment has to be started every time you want to use it by:
+```
+source tflite1-env/bin/activate
+```
+Get object detection **starter model** from the [this TensorFlow website](https://www.tensorflow.org/lite/models/object_detection/overview). When you copy the link from the website you can get and unzip the model like this:
+```
+wget <Link>
+unzip coco* -d Sample_TF_Lite_Model
+```
 
+Now you should be able to run an object detection video with the following commands (a window should appear which shows what your camera observes)
+```python3 TFLite_detection_webcam.py --modeldir=Sample_TF_Lite_Model```
 
 Motion: 
 
