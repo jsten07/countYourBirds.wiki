@@ -48,7 +48,24 @@ To detect the motion correctly (e.g. to not save to many pictures or to miss som
 geany motion.conf
 ```
 
-### Classification:
+### Your configurations:
+First: We would really suggest that you create a OpenSenseMap account and a _senseBox_ corresponding to your Raspberry Pi. With this the counts of your birds can easily be shared on the openSenseMap and used by others.
+In the config.yaml file you can adjust the settings to your preferences, for example:
+- set your openSenseMap account
+- do you want to receive E-Mails? --> set sender and receiver E-Mail
+- in which intervall should the count of birds be send to the openSenseMap
+- ...
 
+Finish your setup by running the prepared setup.py by just typing (when you are in the corresponding folder and have activated the environment):
+```
+python setup.py
+```
+
+If you want to use other TensorflowLite models you have to set them in the TFLite_classify_birds.py (`interpreter = ...`) for another classification model or in the motion.conf (`on_event_end ...`).
 
 # countYourBirds
+Now you should be able to run the **countYourBirds** scripts with
+```
+motion motion.conf
+```
+And with this your Raspberry Pi is running and should send you an E-Mail when he detects a bird in front of the camera!
