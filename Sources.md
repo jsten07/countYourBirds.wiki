@@ -4,6 +4,6 @@
 
 ### Code (+ Tutorials)
 - [Classification](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/lite/examples/python/label_image.py)
--  Tried to create our [own model](https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/training.html) 
 - [Motion detection](https://www.bouvet.no/bouvet-deler/utbrudd/building-a-motion-activated-security-camera-with-the-raspberry-pi-zero)
 - [Pi and Tensorflow setup](https://tutorials-raspberrypi.de/raspberry-pi-objekterkennung-mittels-tensorflow-und-kamera/)
+-  Tried to create our [own model](https://tensorflow-object-detection-api-tutorial.readthedocs.io/en/latest/training.html) 
