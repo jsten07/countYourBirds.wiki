@@ -23,11 +23,17 @@ Create virtual environment:
 sudo pip3 install virtualenv
 python3 -m venv bird-env
 ```
+
+
 This virtual environment has to be started every time you want to use it by:
 ```
 source bird-env/bin/activate
 ```
 
+Install all needed packages via execute the get_pi_requirements.sh script. (This takes a while)
+```
+bash get_pi_requirements.sh
+```
 Just for **test **purposes you now should be able to run an object detection video with the following commands (a window should appear which shows what your camera observes)
 ```
 python3 TFLite_detection_webcam.py --modeldir=Sample_TF_Lite_Model
