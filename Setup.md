@@ -15,7 +15,7 @@ Get packages and files from an existing repository by using the following comman
 ```
 sudo apt-get update
 sudo apt-get upgrade
-git clone https://github.com/jsten07/countYourBirds countYourBirds
+git clone https://github.com/jsten07/countYourBirds /home/pi/countYourBirds
 cd countYourBirds
 ```
 Create virtual environment:
