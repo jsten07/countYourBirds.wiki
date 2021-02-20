@@ -4,6 +4,8 @@
 - Micro SD Card (at least 16 GB, again: the more the better)
 - Power supply
 
+The Hardware can be ordered directly under the following link: https://www.berrybase.de/loadBasket/Nznik0e3CPq
+
 Basic setup of Raspberry Pi can be done like described [here](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up)
 If you don't have screen and keyboard available to use your Pi you can also use VNC like described [here ](https://www.raspberrypi.org/documentation/remote-access/vnc/). With this you benefit from the remote access to your Raspberry Pi from anywhere.
 
