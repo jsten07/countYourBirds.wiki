@@ -36,9 +36,9 @@ Install all needed packages via execute the get_pi_requirements.sh script. (This
 ```
 bash get_pi_requirements.sh
 ```
-Just for **test **purposes you now should be able to run an object detection video with the following commands (a window should appear which shows what your camera observes)
+Just for **test** purposes you now should be able to run an object detection video with the following commands (a window should appear which shows what your camera observes)
 ```
-python3 TFLite_detection_webcam.py --modeldir=Sample_TF_Lite_Model
+python3 TFLite_detection_webcam.py --modeldir=models/Sample_TF_Lite_Model
 ```
 
 ### Motion: 
