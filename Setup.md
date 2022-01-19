@@ -62,6 +62,8 @@ In the config.yaml file you can adjust the settings to your preferences, for exa
 - in which intervall should the count of birds be send to the openSenseMap
 - ...
 
+To do so you need to copy the `config_template.yaml` from the folder `private` to the top directory, rename it to `config.yaml` and adjust the parameters in it (therefore you can use any text editor).
+
 Finish your setup by running the prepared setup.py by just typing (when you are in the corresponding folder and have activated the environment):
 ```
 python setup.py
