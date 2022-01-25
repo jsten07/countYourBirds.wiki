@@ -58,7 +58,7 @@ In the config.yaml file you can adjust the settings to your preferences, for exa
 - do you want to receive E-Mails? --> set sender and receiver E-Mail
   *  sender E-Mail has to be a Google mail 
   *  Create a new Google account.
-  *  Turn Allow less secure apps to ON. Be aware that this makes it easier for others to gain access to your account.
+  *  Turn Allow less secure apps to ON for the sender E-Mail. Be aware that this makes it easier for others to gain access to your account.
 - in which intervall should the count of birds be send to the openSenseMap
 - ...
 
